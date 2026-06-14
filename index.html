@@ -1,0 +1,1593 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vortex Fibra - Internet de Ultra Velocidade</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f5f3ff',
+                            100: '#ede9fe',
+                            500: '#8b5cf6',
+                            600: '#7c3aed',
+                            700: '#6d28d9',
+                            900: '#4c1d95',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen flex flex-col">
+
+    <!-- Cabeçalho / Barra de Navegação -->
+    <header class="sticky top-0 z-50 bg-slate-900/95 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <!-- Logótipo SVG -->
+                <div class="w-10 h-10 rounded-xl bg-brand-600 flex items-center justify-center shadow-lg shadow-brand-500/30">
+                    <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                    </svg>
+                </div>
+                <span class="text-xl font-bold tracking-tight text-white">VORTEX<span class="text-brand-500">FIBRA</span></span>
+            </div>
+            
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                <a href="#beneficios" class="hover:text-brand-500 transition-colors">Benefícios</a>
+                <a href="#planos" class="hover:text-brand-500 transition-colors">Planos</a>
+                <a href="#velocimetro" class="hover:text-brand-500 transition-colors">Teste a sua Velocidade</a>
+                <a href="#cobertura" class="hover:text-brand-500 transition-colors">Verificar Cobertura</a>
+                <a href="#faq" class="hover:text-brand-500 transition-colors">Dúvidas</a>
+            </nav>
+
+            <div>
+                <a href="#cobertura" class="bg-brand-600 hover:bg-brand-700 text-white font-semibold px-5 py-2.5 rounded-lg transition-all duration-200 text-sm shadow-md shadow-brand-500/10 hover:shadow-brand-500/25 inline-block">
+                    Contratar Agora
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Secção Principal (Hero) -->
+    <section class="relative py-20 lg:py-32 overflow-hidden border-b border-slate-800">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(139,92,246,0.12),transparent_45%)]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <span class="inline-flex items-center gap-1.5 py-1 px-3 rounded-full text-xs font-semibold bg-brand-500/10 text-brand-400 border border-brand-500/20">
+                        ⚡ Nova conexão 100% Fibra Óptica
+                    </span>
+                    <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                        A velocidade que a sua casa <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-indigo-400">realmente precisa</span>
+                    </h1>
+                    <p class="text-lg text-slate-400 max-w-2xl mx-auto lg:mx-0">
+                        Assista em 4K, jogue online sem lag e trabalhe em alta performance com a estabilidade incomparável da melhor fibra óptica da região.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4">
+                        <a href="#cobertura" class="bg-brand-600 hover:bg-brand-700 text-white font-semibold px-8 py-4 rounded-xl text-center transition-all shadow-lg shadow-brand-500/25">
+                            Consultar Cobertura Grátis
+                        </a>
+                        <a href="#planos" class="bg-slate-800 hover:bg-slate-700 text-slate-300 font-semibold px-8 py-4 rounded-xl text-center transition-all border border-slate-700">
+                            Ver Planos de Internet
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:col-span-5 relative">
+                    <!-- Ilustração de Conexão Premium -->
+                    <div class="relative bg-slate-800/50 p-8 rounded-3xl border border-slate-700/50 backdrop-blur-sm shadow-2xl">
+                        <div class="flex justify-between items-center mb-6">
+                            <span class="text-xs text-slate-400 uppercase tracking-widest font-semibold">Teste de Conexão</span>
+                            <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping"></span>
+                        </div>
+                        <div class="space-y-4">
+                            <div>
+                                <span class="text-slate-400 text-sm">Download</span>
+                                <div class="text-3xl font-black text-white flex items-baseline gap-1">
+                                    <span>847.4</span> <span class="text-xs text-brand-400 font-normal">Mbps</span>
+                                </div>
+                            </div>
+                            <div class="w-full bg-slate-700/50 rounded-full h-2">
+                                <div class="bg-brand-500 h-2 rounded-full w-[85%]"></div>
+                            </div>
+                            <div class="grid grid-cols-2 gap-4 pt-2">
+                                <div>
+                                    <span class="text-slate-400 text-xs">Upload</span>
+                                    <div class="text-lg font-bold text-white">492.1 Mb/s</div>
+                                </div>
+                                <div>
+                                    <span class="text-slate-400 text-xs">Ping Latência</span>
+                                    <div class="text-lg font-bold text-emerald-400">2 ms</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secção Benefícios -->
+    <section id="beneficios" class="py-24 bg-slate-900/50 relative border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-500">Vantagens Exclusivas</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Porquê escolher a Vortex Fibra?</h2>
+                <p class="text-slate-400 text-lg">
+                    Muito mais do que velocidade. Oferecemos uma infraestrutura robusta projetada para que nunca sofra com quedas ou oscilações.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Benefício 1 -->
+                <div class="bg-slate-800/30 p-8 rounded-2xl border border-slate-700/50 hover:border-brand-500/40 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-400 flex items-center justify-center mb-6 group-hover:bg-brand-600 group-hover:text-white transition-all">
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Ultra Velocidade Constante</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Esqueça a lentidão nas horas de ponta. A nossa rede de fibra entrega 100% da velocidade contratada a qualquer hora do dia.
+                    </p>
+                </div>
+
+                <!-- Benefício 2 -->
+                <div class="bg-slate-800/30 p-8 rounded-2xl border border-slate-700/50 hover:border-brand-500/40 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-400 flex items-center justify-center mb-6 group-hover:bg-brand-600 group-hover:text-white transition-all">
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Estabilidade Absoluta</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Ligação via cabos ópticos subterrâneos e aéreos blindados contra interferências eletromagnéticas e condições climatéricas adversas.
+                    </p>
+                </div>
+
+                <!-- Benefício 3 -->
+                <div class="bg-slate-800/30 p-8 rounded-2xl border border-slate-700/50 hover:border-brand-500/40 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-400 flex items-center justify-center mb-6 group-hover:bg-brand-600 group-hover:text-white transition-all">
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071a9 9 0 0112.138 0M4.929 7.929a13 13 0 0114.142 0" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Router Wi-Fi 6 Grátis</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Incluído no comodato as melhores tecnologias do mercado para garantir uma cobertura de sinal excelente em toda a sua residência.
+                    </p>
+                </div>
+
+                <!-- Benefício 4 -->
+                <div class="bg-slate-800/30 p-8 rounded-2xl border border-slate-700/50 hover:border-brand-500/40 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-400 flex items-center justify-center mb-6 group-hover:bg-brand-600 group-hover:text-white transition-all">
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Instalação 100% Gratuita</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Garantimos a ativação rápida sem taxas adicionais de instalação e visitas de técnicos qualificados na sua residência.
+                    </p>
+                </div>
+
+                <!-- Benefício 5 -->
+                <div class="bg-slate-800/30 p-8 rounded-2xl border border-slate-700/50 hover:border-brand-500/40 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-400 flex items-center justify-center mb-6 group-hover:bg-brand-600 group-hover:text-white transition-all">
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Suporte 24h Disponível</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        A nossa equipa está pronta para o atender de dia ou de noite. Tenha suporte de verdade com técnicos locais e atenciosos.
+                    </p>
+                </div>
+
+                <!-- Benefício 6 -->
+                <div class="bg-slate-800/30 p-8 rounded-2xl border border-slate-700/50 hover:border-brand-500/40 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-400 flex items-center justify-center mb-6 group-hover:bg-brand-600 group-hover:text-white transition-all">
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Segurança Cibernética</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Routers configurados com encriptação avançada WPA3 para proteger a privacidade dos dados de toda a sua família.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secção Planos -->
+    <section id="planos" class="py-24 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-500">Planos Sob Medida</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Escolha a sua velocidade</h2>
+                <p class="text-slate-400 text-lg">
+                    Planos flexíveis com o melhor custo-benefício. Perfeitos para todos os perfis.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 items-stretch">
+                <!-- Plano 1 -->
+                <div class="bg-slate-800/20 rounded-3xl border border-slate-700 p-8 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-lg font-bold text-slate-300">Plano Essencial</h3>
+                        <div class="mt-4 flex items-baseline gap-1">
+                            <span class="text-5xl font-black text-white">400</span>
+                            <span class="text-xl font-bold text-brand-400">Mega</span>
+                        </div>
+                        <p class="text-slate-400 text-sm mt-2">Ideal para navegação, redes sociais e streaming básico em até 2 ecrãs.</p>
+                        <hr class="border-slate-700 my-6">
+                        <ul class="space-y-3.5 text-sm text-slate-300">
+                            <li class="flex items-center gap-2">🟢 Wi-Fi Grátis Incluído</li>
+                            <li class="flex items-center gap-2">🟢 Instalação gratuita</li>
+                            <li class="flex items-center gap-2">🟢 Sem limites de dados</li>
+                            <li class="flex items-center gap-2">🟢 Suporte digital de segunda a sexta</li>
+                        </ul>
+                    </div>
+                    <div class="mt-8">
+                        <div class="text-center mb-4">
+                            <span class="text-slate-400 text-xs">Por apenas</span>
+                            <div class="text-3xl font-bold text-white">R$ 99,90 <span class="text-xs font-normal text-slate-400">/mês</span></div>
+                        </div>
+                        <button onclick="window.abrirModalAssinatura('Plano Essencial - 400 Mega', '99,90')" class="block w-full bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-4 rounded-xl text-center border border-slate-600 transition-colors">
+                            Assinar Agora
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Plano 2 (Destaque) -->
+                <div class="bg-gradient-to-b from-brand-900/50 to-slate-800/40 rounded-3xl border-2 border-brand-500 p-8 flex flex-col justify-between relative shadow-xl shadow-brand-500/5">
+                    <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-brand-600 text-white text-xs font-bold uppercase tracking-wider py-1 px-3 rounded-full">
+                        Mais Vendido 🏆
+                    </span>
+                    <div>
+                        <h3 class="text-lg font-bold text-brand-300">Plano Gamer Pro</h3>
+                        <div class="mt-4 flex items-baseline gap-1">
+                            <span class="text-5xl font-black text-white">700</span>
+                            <span class="text-xl font-bold text-brand-400">Mega</span>
+                        </div>
+                        <p class="text-slate-300 text-sm mt-2">Ideal para gamers profissionais, streaming em 4K simultâneos e Home Office pesado.</p>
+                        <hr class="border-brand-500/30 my-6">
+                        <ul class="space-y-3.5 text-sm text-slate-200">
+                            <li class="flex items-center gap-2">🚀 Router Wi-Fi 6 de alta performance</li>
+                            <li class="flex items-center gap-2">🚀 Fibra com menor latência para jogos</li>
+                            <li class="flex items-center gap-2">🚀 Upload de até 350 Mbps</li>
+                            <li class="flex items-center gap-2">🚀 Suporte prioritário 24/7</li>
+                        </ul>
+                    </div>
+                    <div class="mt-8">
+                        <div class="text-center mb-4">
+                            <span class="text-slate-300 text-xs">Por apenas</span>
+                            <div class="text-3xl font-bold text-white">R$ 129,90 <span class="text-xs font-normal text-slate-400">/mês</span></div>
+                        </div>
+                        <button onclick="window.abrirModalAssinatura('Plano Gamer Pro - 700 Mega', '129,90')" class="block w-full bg-brand-600 hover:bg-brand-700 text-white font-bold py-3 px-4 rounded-xl text-center transition-all shadow-md shadow-brand-500/20">
+                            Assinar Agora
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Plano 3 -->
+                <div class="bg-slate-800/20 rounded-3xl border border-slate-700 p-8 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-lg font-bold text-slate-300">Plano Ultra Max</h3>
+                        <div class="mt-4 flex items-baseline gap-1">
+                            <span class="text-5xl font-black text-white">1</span>
+                            <span class="text-xl font-bold text-brand-400">Giga</span>
+                        </div>
+                        <p class="text-slate-400 text-sm mt-2">Tecnologia extrema para casas inteligentes ligadas ou grandes escritórios.</p>
+                        <hr class="border-slate-700 my-6">
+                        <ul class="space-y-3.5 text-sm text-slate-300">
+                            <li class="flex items-center gap-2">👑 Router Wi-Fi 6 Mesh de última geração</li>
+                            <li class="flex items-center gap-2">👑 Instalação agendada prioritária</li>
+                            <li class="flex items-center gap-2">👑 Link redundante de alta fiabilidade</li>
+                            <li class="flex items-center gap-2">👑 Suporte Premium WhatsApp/Chamada</li>
+                        </ul>
+                    </div>
+                    <div class="mt-8">
+                        <div class="text-center mb-4">
+                            <span class="text-slate-400 text-xs">Por apenas</span>
+                            <div class="text-3xl font-bold text-white">R$ 199,90 <span class="text-xs font-normal text-slate-400">/mês</span></div>
+                        </div>
+                        <button onclick="window.abrirModalAssinatura('Plano Ultra Max - 1 Giga', '199,90')" class="block w-full bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-4 rounded-xl text-center border border-slate-600 transition-colors">
+                            Assinar Agora
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Velocímetro / Speedtest Section -->
+    <section id="velocimetro" class="py-24 bg-gradient-to-b from-slate-900 to-slate-950 relative border-b border-slate-800">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(139,92,246,0.05),transparent_60%)]"></div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="text-center max-w-3xl mx-auto mb-12 space-y-4">
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-500 font-mono">Speedtest Integrado</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Teste a sua Conexão Atual</h2>
+                <p class="text-slate-400 text-lg">
+                    Veja como está a sua ligação agora mesmo com o nosso testador de alta precisão ou faça uma contraprova no canal oficial do Speedtest.
+                </p>
+            </div>
+
+            <!-- Painel do Velocímetro -->
+            <div class="bg-slate-800/40 p-8 sm:p-12 rounded-3xl border border-slate-700/60 backdrop-blur shadow-2xl relative overflow-hidden flex flex-col items-center">
+                
+                <!-- Velocímetro Gráfico -->
+                <div class="relative w-64 h-64 flex items-center justify-center mb-8">
+                    <!-- SVG do arco indicador de velocidade -->
+                    <svg class="w-full h-full transform -rotate-90" viewBox="0 0 200 200">
+                        <!-- Background Circle -->
+                        <circle cx="100" cy="100" r="80" stroke="rgba(30, 41, 59, 0.8)" stroke-width="12" fill="transparent" />
+                        <!-- Active Speed Circle Segment -->
+                        <circle id="gauge-fill" cx="100" cy="100" r="80" stroke="#8b5cf6" stroke-width="12" fill="transparent" 
+                                stroke-dasharray="502" stroke-dashoffset="502" stroke-linecap="round" class="transition-all duration-300 ease-out" />
+                    </svg>
+
+                    <!-- Mostrador de texto centralizado -->
+                    <div class="absolute text-center">
+                        <span id="speed-indicator-val" class="text-5xl font-black text-white tracking-tight">0.0</span>
+                        <div id="speed-unit" class="text-xs text-brand-400 font-bold uppercase tracking-widest mt-1">Mbps</div>
+                        <div id="current-phase" class="text-[10px] text-slate-400 font-semibold uppercase mt-1">Pronto</div>
+                    </div>
+                </div>
+
+                <!-- Painel de Métricas Secundárias -->
+                <div class="grid grid-cols-3 gap-6 w-full max-w-lg bg-slate-900/60 p-5 rounded-2xl border border-slate-700/50 mb-8 text-center">
+                    <div>
+                        <span class="block text-slate-400 text-xs font-semibold uppercase tracking-wider mb-1">Ping</span>
+                        <span id="ping-val" class="text-lg font-bold text-white">-- <span class="text-xs text-slate-500">ms</span></span>
+                    </div>
+                    <div>
+                        <span class="block text-slate-400 text-xs font-semibold uppercase tracking-wider mb-1">Download</span>
+                        <span id="download-val" class="text-lg font-bold text-white">-- <span class="text-xs text-slate-500">Mbps</span></span>
+                    </div>
+                    <div>
+                        <span class="block text-slate-400 text-xs font-semibold uppercase tracking-wider mb-1">Upload</span>
+                        <span id="upload-val" class="text-lg font-bold text-white">-- <span class="text-xs text-slate-500">Mbps</span></span>
+                    </div>
+                </div>
+
+                <!-- Botão de Ação -->
+                <div class="flex flex-col sm:flex-row gap-4 w-full justify-center">
+                    <button id="btn-start-speed" class="bg-brand-600 hover:bg-brand-700 text-white font-bold px-8 py-4 rounded-xl transition-all shadow-lg shadow-brand-500/20 w-full sm:w-auto text-center cursor-pointer">
+                        🚀 Iniciar Teste de Velocidade
+                    </button>
+                    <a href="https://www.speedtest.net/" target="_blank" rel="noopener noreferrer" class="bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold px-8 py-4 rounded-xl border border-slate-700 text-center transition-all flex items-center justify-center gap-2">
+                        🌐 Ir para o Speedtest.net oficial ↗
+                    </a>
+                </div>
+
+                <!-- Mensagem de Comparativo com a Vortex -->
+                <div id="speedtest-suggestion" class="hidden mt-8 p-4 bg-brand-900/40 border border-brand-500/25 rounded-2xl max-w-md text-center animate-fadeIn">
+                    <h4 class="font-bold text-white mb-1 text-sm">💡 A sua internet atual poderia ser muito mais rápida!</h4>
+                    <p class="text-xs text-slate-300">
+                        O nosso plano <strong class="text-brand-400">Gamer Pro de 700 Mega</strong> entrega uma performance ultra-estável e rápida em relação a conexões tradicionais.
+                    </p>
+                    <a href="#cobertura" class="inline-block text-xs bg-brand-600 hover:bg-brand-500 text-white font-bold py-1.5 px-4 rounded-lg mt-3 transition-colors">
+                        Consultar Cobertura para o meu endereço
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cobertura Section -->
+    <section id="cobertura" class="py-24 bg-gradient-to-b from-slate-900 to-slate-950 relative border-b border-slate-800">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,rgba(139,92,246,0.08),transparent_40%)]"></div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="text-center max-w-3xl mx-auto mb-12 space-y-4">
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-500">Consulta de Disponibilidade</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white">A sua rua já tem Vortex Fibra?</h2>
+                <p class="text-slate-400 text-lg">
+                    Insira o seu endereço ou use o nosso endereço de sede corporativa para verificar como o sistema de validação funciona na prática.
+                </p>
+            </div>
+
+            <!-- Formulário de Cobertura -->
+            <div class="bg-slate-800/40 p-8 sm:p-12 rounded-3xl border border-slate-700/60 backdrop-blur shadow-2xl">
+                <form id="form-cobertura" class="space-y-6">
+                    <div class="grid sm:grid-cols-3 gap-4">
+                        <div class="sm:col-span-1">
+                            <label for="cep" class="block text-sm font-medium text-slate-300 mb-1.5">CEP</label>
+                            <input type="text" id="cep" placeholder="01310-100" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-500 transition-colors" required>
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label for="endereco" class="block text-sm font-medium text-slate-300 mb-1.5">Endereço Completo</label>
+                            <input type="text" id="endereco" placeholder="Ex: Avenida Paulista, 1000" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-500 transition-colors" required>
+                        </div>
+                    </div>
+
+                    <!-- Botões de Ação -->
+                    <div class="flex flex-col sm:flex-row gap-3 items-center justify-between pt-2">
+                        <button type="button" id="btn-sede" class="text-sm text-brand-400 hover:text-brand-300 underline font-medium transition-colors cursor-pointer py-2">
+                            📍 Usar endereço da nossa sede (Para teste)
+                        </button>
+                        <button type="submit" class="w-full sm:w-auto bg-brand-600 hover:bg-brand-700 text-white font-bold px-8 py-3.5 rounded-xl transition-all shadow-lg shadow-brand-500/10 hover:shadow-brand-500/20">
+                            Verificar Cobertura
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Div de Resultado Dinâmico -->
+                <div id="resultado-cobertura" class="hidden mt-8 transition-all duration-300">
+                    <!-- O resultado será renderizado aqui via JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ / Dúvidas Frequentes Section -->
+    <section id="faq" class="py-24 border-b border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-500">Perguntas Frequentes</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Central de Dúvidas</h2>
+                <p class="text-slate-400 text-lg">
+                    Tire as suas dúvidas rápidas sobre planos, instalação e suporte.
+                </p>
+            </div>
+
+            <!-- Lista de Acordeão FAQ -->
+            <div class="space-y-4">
+                <!-- FAQ Item 1 -->
+                <div class="bg-slate-800/30 rounded-xl border border-slate-700/50 overflow-hidden">
+                    <button onclick="toggleFaq(1)" class="w-full text-left p-6 flex justify-between items-center hover:bg-slate-800/50 transition-colors">
+                        <span class="font-semibold text-white">Quanto tempo demora para instalar a internet na minha casa?</span>
+                        <span id="faq-icon-1" class="text-brand-400 font-bold transition-transform duration-200">+</span>
+                    </button>
+                    <div id="faq-answer-1" class="hidden p-6 pt-0 text-sm text-slate-400 border-t border-slate-800/50">
+                        Após a confirmação da viabilidade e contratação do plano, a nossa equipa de agendamento entrará em contacto para agendar a instalação em até 48 horas úteis, de acordo com a sua disponibilidade de horários.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="bg-slate-800/30 rounded-xl border border-slate-700/50 overflow-hidden">
+                    <button onclick="toggleFaq(2)" class="w-full text-left p-6 flex justify-between items-center hover:bg-slate-800/50 transition-colors">
+                        <span class="font-semibold text-white">Os planos possuem limite ou franquia mensal de dados?</span>
+                        <span id="faq-icon-2" class="text-brand-400 font-bold transition-transform duration-200">+</span>
+                    </button>
+                    <div id="faq-answer-2" class="hidden p-6 pt-0 text-sm text-slate-400 border-t border-slate-800/50">
+                        Não! Todos os planos da Vortex Fibra possuem navegação e downloads ilimitados. Pode assistir a vídeos, descarregar ficheiros pesados e manter diversos dispositivos ligados sem qualquer redução de velocidade no fim do mês.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="bg-slate-800/30 rounded-xl border border-slate-700/50 overflow-hidden">
+                    <button onclick="toggleFaq(3)" class="w-full text-left p-6 flex justify-between items-center hover:bg-slate-800/50 transition-colors">
+                        <span class="font-semibold text-white">Existe fidelização nos planos contratados?</span>
+                        <span id="faq-icon-3" class="text-brand-400 font-bold transition-transform duration-200">+</span>
+                    </button>
+                    <div id="faq-answer-3" class="hidden p-6 pt-0 text-sm text-slate-400 border-t border-slate-800/50">
+                        Para garantir a isenção total das taxas de instalação e configuração do router Wi-Fi na sua casa, os nossos planos possuem um contrato padrão de permanência mínima de 12 meses.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="bg-slate-800/30 rounded-xl border border-slate-700/50 overflow-hidden">
+                    <button onclick="toggleFaq(4)" class="w-full text-left p-6 flex justify-between items-center hover:bg-slate-800/50 transition-colors">
+                        <span class="font-semibold text-white">Como funcionam as formas de pagamento disponíveis?</span>
+                        <span id="faq-icon-4" class="text-brand-400 font-bold transition-transform duration-200">+</span>
+                    </button>
+                    <div id="faq-answer-4" class="hidden p-6 pt-0 text-sm text-slate-400 border-t border-slate-800/50">
+                        Oferecemos diversas opções fáceis de pagamento, incluindo Boleto Bancário via e-mail ou WhatsApp, PIX com desconto na data de vencimento e Débito Direto em conta ou Cartão de Crédito.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Atalho Importante para o Suporte -->
+            <div class="mt-12 p-6 bg-brand-900/30 border border-brand-500/20 rounded-2xl flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="text-center sm:text-left">
+                    <h4 class="font-bold text-white text-lg">Ainda tem dúvidas ou prefere falar com um assistente?</h4>
+                    <p class="text-slate-300 text-sm">Entre em contacto agora mesmo com a nossa equipa de suporte dedicada.</p>
+                </div>
+                <a href="#suporte" class="bg-brand-600 hover:bg-brand-700 text-white font-bold px-6 py-3 rounded-xl text-sm transition-all shadow-md shadow-brand-500/10 flex items-center gap-2 group shrink-0">
+                    Ir para o Suporte ao Cliente
+                    <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Suporte & Contacto Footer Section -->
+    <footer id="suporte" class="bg-slate-950 pt-20 pb-10 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 pb-16 border-b border-slate-800">
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="flex items-center gap-2">
+                        <div class="w-10 h-10 rounded-xl bg-brand-600 flex items-center justify-center">
+                            <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                        </div>
+                        <span class="text-xl font-bold tracking-tight text-white">VORTEX<span class="text-brand-500">FIBRA</span></span>
+                    </div>
+                    <p class="text-slate-400 text-sm max-w-sm">
+                        Ligando pessoas e negócios através da velocidade da luz. Atendimento focado no cliente com suporte imediato.
+                    </p>
+                    <div class="space-y-3">
+                        <div class="flex items-center gap-3 text-sm text-slate-300">
+                            <span class="text-brand-400">📞</span> (11) 4003-8291 (Atendimento Geral)
+                        </div>
+                        <div class="flex items-center gap-3 text-sm text-slate-300">
+                            <span class="text-brand-400">💬</span> (11) 99823-1123 (WhatsApp Suporte)
+                        </div>
+                        <div class="flex items-center gap-3 text-sm text-slate-300">
+                            <span class="text-brand-400">✉️</span> suporte@vortexfibra.com.br
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulário de Contacto Direto -->
+                <div class="lg:col-span-7 bg-slate-900/50 p-8 rounded-2xl border border-slate-800">
+                    <h3 class="text-lg font-bold text-white mb-2">Envie uma mensagem direta ao suporte</h3>
+                    <p class="text-slate-400 text-sm mb-6">Os nossos assistentes respondem em média em até 15 minutos.</p>
+                    <form id="form-suporte" class="space-y-4">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <input type="text" id="suporte-nome" placeholder="O seu nome" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-brand-500 transition-colors" required>
+                            <input type="email" id="suporte-email" placeholder="O seu melhor e-mail" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-brand-500 transition-colors" required>
+                        </div>
+                        <textarea id="suporte-mensagem" rows="4" placeholder="Como o podemos ajudar hoje?" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-brand-500 transition-colors" required></textarea>
+                        <button type="submit" class="w-full bg-brand-600 hover:bg-brand-700 text-white font-bold py-3 px-4 rounded-lg text-sm transition-all shadow-md shadow-brand-500/10">
+                            Enviar para o Suporte Técnico
+                        </button>
+                    </form>
+                    <div id="suporte-feedback" class="hidden mt-4 p-3 bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-sm rounded-lg text-center">
+                        Mensagem enviada com sucesso! Ela foi guardada na nuvem do seu painel administrativo.
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4 pt-10 text-xs text-slate-500">
+                <p>&copy; 2026 Vortex Fibra Telecomunicações S.A. CNPJ 12.345.678/0001-90.</p>
+                <div class="flex items-center gap-4">
+                    <button id="btn-admin-modal" class="text-brand-400 hover:text-brand-300 underline cursor-pointer font-semibold">🔐 Painel Administrativo</button>
+                    <p>Sede: Avenida Paulista, 1000 - Bela Vista, São Paulo - SP</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL DE CADASTRO DE ASSINATURA -->
+    <div id="assinatura-modal" class="fixed inset-0 z-[100] bg-slate-950/80 backdrop-blur-md hidden items-center justify-center p-4">
+        <div class="bg-slate-900 border border-slate-800 rounded-3xl w-full max-w-2xl p-6 sm:p-8 shadow-2xl relative overflow-y-auto max-h-[95vh]">
+            <button id="btn-close-assinatura" class="absolute top-6 right-6 text-slate-400 hover:text-white text-2xl font-bold cursor-pointer">&times;</button>
+            
+            <!-- Conteúdo Principal do Formulário -->
+            <div id="assinatura-form-view" class="space-y-6">
+                <div class="text-center">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-400">Passo Final</span>
+                    <h3 class="text-2xl font-extrabold text-white mt-1">Concluir Cadastro de Assinatura</h3>
+                    <p class="text-slate-400 text-sm mt-1">Preencha seus dados para receber a melhor fibra em sua casa.</p>
+                </div>
+
+                <!-- Detalhes do Plano Selecionado -->
+                <div class="bg-slate-950 p-4 rounded-xl border border-slate-800 flex justify-between items-center">
+                    <div>
+                        <span class="text-xs text-slate-500 block uppercase font-bold">Plano Escolhido:</span>
+                        <span id="selected-plan-name" class="font-bold text-white text-lg">Plano Gamer Pro - 700 Mega</span>
+                    </div>
+                    <div class="text-right">
+                        <span class="text-xs text-slate-500 block uppercase font-bold">Mensalidade:</span>
+                        <span id="selected-plan-price" class="font-bold text-brand-400 text-lg">R$ 129,90</span>
+                    </div>
+                </div>
+
+                <!-- Formulário de Cadastro -->
+                <form id="form-assinatura-cadastro" class="space-y-4">
+                    <!-- Informações Pessoais -->
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-400 uppercase mb-1">Nome Completo</label>
+                            <input type="text" id="cad-nome" placeholder="Seu nome" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-brand-500" required>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-400 uppercase mb-1">E-mail</label>
+                            <input type="email" id="cad-email" placeholder="seuemail@exemplo.com" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-brand-500" required>
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-400 uppercase mb-1">Telefone / WhatsApp</label>
+                            <input type="tel" id="cad-tel" placeholder="(11) 99999-9999" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-brand-500" required>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-400 uppercase mb-1">CPF (Apenas Números)</label>
+                            <input type="text" id="cad-cpf" placeholder="000.000.000-00" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-brand-500" required>
+                        </div>
+                    </div>
+
+                    <!-- Endereço de Instalação -->
+                    <hr class="border-slate-800 my-2">
+                    <span class="block text-xs font-bold text-slate-500 uppercase">Endereço de Instalação</span>
+
+                    <div class="grid sm:grid-cols-3 gap-4">
+                        <div class="sm:col-span-1">
+                            <label class="block text-xs font-bold text-slate-400 uppercase mb-1">CEP</label>
+                            <input type="text" id="cad-cep" placeholder="01310-100" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-brand-500" required>
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label class="block text-xs font-bold text-slate-400 uppercase mb-1">Logradouro / Rua / Avenida</label>
+                            <input type="text" id="cad-endereco" placeholder="Ex: Avenida Paulista" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-brand-500" required>
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-3 gap-4">
+                        <div class="sm:col-span-1">
+                            <label class="block text-xs font-bold text-slate-400 uppercase mb-1">Número</label>
+                            <input type="text" id="cad-numero" placeholder="1000" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-brand-500" required>
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label class="block text-xs font-bold text-slate-400 uppercase mb-1">Complemento / Bloco / Apto</label>
+                            <input type="text" id="cad-complemento" placeholder="Ex: Apto 42" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-brand-500">
+                        </div>
+                    </div>
+
+                    <!-- Botão de Finalizar -->
+                    <button type="submit" class="w-full bg-brand-600 hover:bg-brand-700 text-white font-bold py-3.5 rounded-xl transition-all shadow-lg shadow-brand-500/20 text-sm mt-4">
+                        Confirmar e Solicitar Instalação
+                    </button>
+                </form>
+            </div>
+
+            <!-- Tela de Confirmação de Sucesso -->
+            <div id="assinatura-sucesso-view" class="hidden text-center py-8 space-y-6">
+                <div class="w-20 h-20 bg-emerald-500/10 text-emerald-400 rounded-full flex items-center justify-center mx-auto text-4xl animate-bounce">✓</div>
+                <div class="space-y-2">
+                    <h3 class="text-2xl font-extrabold text-white">Parabéns pela Escolha! 🎉</h3>
+                    <p class="text-slate-300 text-sm">Seu pedido de assinatura de internet foi enviado com sucesso para a nossa equipe técnica.</p>
+                    <p class="text-xs text-slate-400 max-w-md mx-auto">Em menos de 24h, um especialista entrará em contato pelo seu telefone cadastrado para agendar a ativação gratuita da sua fibra.</p>
+                </div>
+                <button id="btn-fechar-sucesso" class="bg-slate-800 hover:bg-slate-700 text-white font-bold py-2.5 px-6 rounded-xl text-sm transition-colors cursor-pointer">
+                    Voltar ao Site
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL DO PAINEL ADMINISTRATIVO (Exclusivo para e1872361@edu.mt.gov.br) -->
+    <div id="admin-modal" class="fixed inset-0 z-[100] bg-slate-950/80 backdrop-blur-md hidden items-center justify-center p-4">
+        <div class="bg-slate-900 border border-slate-800 rounded-3xl w-full max-w-5xl max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-2xl relative">
+            <button id="btn-close-admin" class="absolute top-6 right-6 text-slate-400 hover:text-white text-2xl font-bold cursor-pointer">&times;</button>
+            
+            <div id="admin-auth-view" class="space-y-6 max-w-md mx-auto py-12">
+                <div class="text-center space-y-2">
+                    <div class="w-14 h-14 bg-brand-500/10 text-brand-400 rounded-2xl flex items-center justify-center mx-auto mb-4 text-2xl">🔐</div>
+                    <h3 class="text-2xl font-extrabold text-white">Acesso Restrito</h3>
+                    <p class="text-slate-400 text-sm">Introduza o seu e-mail autorizado para visualizar as dúvidas, assinaturas e solicitações enviadas pelos utilizadores do site.</p>
+                </div>
+                <div class="space-y-3">
+                    <input type="email" id="admin-email-input" placeholder="e1872361@edu.mt.gov.br" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-500">
+                    <button id="btn-verify-admin" class="w-full bg-brand-600 hover:bg-brand-700 text-white font-bold py-3 rounded-xl transition-colors cursor-pointer">Aceder ao Painel</button>
+                    <p id="admin-error-msg" class="hidden text-rose-400 text-center text-xs font-semibold">E-mail não autorizado para acesso.</p>
+                </div>
+            </div>
+
+            <!-- Painel de Dados Restritos -->
+            <div id="admin-dashboard-view" class="hidden space-y-8">
+                <div class="border-b border-slate-800 pb-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-emerald-400">Autenticado com Sucesso</span>
+                        <h3 class="text-2xl font-extrabold text-white">Painel da Vortex Fibra 👑</h3>
+                        <p class="text-xs text-slate-400">Utilizador administrador: <span class="text-slate-200">e1872361@edu.mt.gov.br</span></p>
+                    </div>
+                    <button id="btn-logout-admin" class="text-xs text-rose-400 hover:text-rose-300 underline font-semibold">Sair do Painel</button>
+                </div>
+
+                <!-- Separadores de Navegação -->
+                <div class="flex border-b border-slate-800 gap-6 overflow-x-auto">
+                    <button id="tab-assinaturas" class="pb-3 border-b-2 border-brand-500 text-white font-bold text-sm whitespace-nowrap">Assinaturas (<span id="count-assinaturas">0</span>)</button>
+                    <button id="tab-duvidas" class="pb-3 border-b-2 border-transparent text-slate-400 hover:text-white font-bold text-sm whitespace-nowrap">Dúvidas (<span id="count-duvidas">0</span>)</button>
+                    <button id="tab-espera" class="pb-3 border-b-2 border-transparent text-slate-400 hover:text-white font-bold text-sm whitespace-nowrap">Lista de Espera (<span id="count-espera">0</span>)</button>
+                    <button id="tab-database-txt" class="pb-3 border-b-2 border-transparent text-slate-400 hover:text-white font-bold text-sm whitespace-nowrap">📁 Banco de Dados (.txt)</button>
+                </div>
+
+                <!-- Conteúdo Tab: Assinaturas -->
+                <div id="tab-content-assinaturas" class="space-y-4">
+                    <div id="assinaturas-list" class="space-y-4 max-h-[50vh] overflow-y-auto pr-2">
+                        <p class="text-slate-500 text-center py-8">Nenhuma assinatura realizada até ao momento.</p>
+                    </div>
+                </div>
+
+                <!-- Conteúdo Tab: Dúvidas -->
+                <div id="tab-content-duvidas" class="space-y-4 hidden">
+                    <div id="duvidas-list" class="space-y-4 max-h-[50vh] overflow-y-auto pr-2">
+                        <p class="text-slate-500 text-center py-8">Nenhuma dúvida enviada até ao momento.</p>
+                    </div>
+                </div>
+
+                <!-- Conteúdo Tab: Lista de Espera -->
+                <div id="tab-content-espera" class="space-y-4 hidden">
+                    <div id="espera-list" class="space-y-4 max-h-[50vh] overflow-y-auto pr-2">
+                        <p class="text-slate-500 text-center py-8">Ninguém na lista de espera até ao momento.</p>
+                    </div>
+                </div>
+
+                <!-- Conteúdo Tab: Banco de Dados (.txt) -->
+                <div id="tab-content-database-txt" class="space-y-6 hidden">
+                    <div class="bg-slate-950 p-6 rounded-2xl border border-slate-800 space-y-4">
+                        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                            <div>
+                                <h4 class="font-bold text-white text-lg">Baixar Banco de Dados em .txt</h4>
+                                <p class="text-xs text-slate-400">Exporte todos os logs e cadastros estruturados de forma limpa em arquivos de texto comuns.</p>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                <button id="btn-export-assinaturas-txt" class="bg-brand-600 hover:bg-brand-700 text-white font-bold text-xs py-2 px-3 rounded-lg transition-colors cursor-pointer">
+                                    📥 Baixar Assinaturas (.txt)
+                                </button>
+                                <button id="btn-export-duvidas-txt" class="bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold text-xs py-2 px-3 rounded-lg transition-colors cursor-pointer border border-slate-700">
+                                    📥 Baixar Dúvidas (.txt)
+                                </button>
+                                <button id="btn-export-espera-txt" class="bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold text-xs py-2 px-3 rounded-lg transition-colors cursor-pointer border border-slate-700">
+                                    📥 Baixar Lista de Espera (.txt)
+                                </button>
+                            </div>
+                        </div>
+
+                        <hr class="border-slate-800">
+
+                        <div class="space-y-2">
+                            <label class="block text-xs font-bold text-slate-400 uppercase">Pré-visualização do Arquivo de Assinaturas (TXT)</label>
+                            <textarea id="txt-preview-box" rows="12" class="w-full bg-slate-900 text-slate-300 font-mono text-xs p-4 rounded-xl border border-slate-800 focus:outline-none focus:border-brand-500" readonly></textarea>
+                            <div class="flex justify-between items-center text-xs">
+                                <span class="text-slate-500">Este formato de arquivo é compatível com qualquer editor de texto (Bloco de Notas, Word, etc).</span>
+                                <button id="btn-copy-txt" class="text-brand-400 hover:text-brand-300 font-bold underline cursor-pointer">Copiar Conteúdo do TXT</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts do Sistema Geral -->
+    <script>
+        // Funções de interface síncronas que não dependem de módulos ou Firebase
+        function toggleFaq(id) {
+            const answer = document.getElementById(`faq-answer-${id}`);
+            const icon = document.getElementById(`faq-icon-${id}`);
+            if (answer.classList.contains('hidden')) {
+                answer.classList.remove('hidden');
+                icon.textContent = '−';
+                icon.classList.add('text-brand-500');
+            } else {
+                answer.classList.add('hidden');
+                icon.textContent = '+';
+                icon.classList.remove('text-brand-500');
+            }
+        }
+    </script>
+
+    <!-- Firebase & Core Application Logic Module -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, collection, addDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // Configuração de segurança para inicialização isolada
+        const firebaseConfig = typeof __firebase_config !== 'undefined' 
+            ? JSON.parse(__firebase_config) 
+            : {
+                apiKey: "",
+                authDomain: "vortex-mock.firebaseapp.com",
+                projectId: "vortex-mock",
+                storageBucket: "vortex-mock.appspot.com",
+                messagingSenderId: "12345",
+                appId: "1-12345-mock"
+            };
+
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'vortex-fibra-telecom';
+        
+        let app, auth, db;
+        let user = null;
+        let assinaturasData = [];
+        let duvidasData = [];
+        let esperaData = [];
+
+        // Inicializar com proteção total para não falhar caso a configuração esteja offline
+        try {
+            app = initializeApp(firebaseConfig);
+            auth = getAuth(app);
+            db = getFirestore(app);
+
+            // Ouvinte do estado de autenticação
+            onAuthStateChanged(auth, (u) => {
+                user = u;
+                if (user) {
+                    conectarBancoDeDados();
+                }
+            });
+
+            // Autenticação assíncrona robusta
+            const autenticar = async () => {
+                try {
+                    if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                        await signInWithCustomToken(auth, __initial_auth_token);
+                    } else {
+                        await signInAnonymously(auth);
+                    }
+                } catch (e) {
+                    console.warn("Autenticado em modo local.");
+                }
+            };
+            autenticar();
+        } catch (e) {
+            console.warn("Operando no modo offline local de simulação.");
+        }
+
+        // Elementos DOM principais
+        const formCobertura = document.getElementById('form-cobertura');
+        const formSuporte = document.getElementById('form-suporte');
+        const formAssinaturaCadastro = document.getElementById('form-assinatura-cadastro');
+        const btnSede = document.getElementById('btn-sede');
+        const btnStartSpeed = document.getElementById('btn-start-speed');
+        
+        // Atribuição de ouvintes locais diretos para garantir responsividade sem erros
+        if (btnSede) btnSede.addEventListener('click', usarEnderecoSede);
+        if (formCobertura) formCobertura.addEventListener('submit', verificarCobertura);
+        if (formSuporte) formSuporte.addEventListener('submit', salvarDuvidaSuporte);
+        if (btnStartSpeed) btnStartSpeed.addEventListener('click', iniciarTesteVelocidade);
+        if (formAssinaturaCadastro) formAssinaturaCadastro.addEventListener('submit', salvarCadastroAssinatura);
+
+        // Lógica do Modal de Assinatura
+        const assinaturaModal = document.getElementById('assinatura-modal');
+        const btnCloseAssinatura = document.getElementById('btn-close-assinatura');
+        const btnFecharSucesso = document.getElementById('btn-fechar-sucesso');
+        const planNameEl = document.getElementById('selected-plan-name');
+        const planPriceEl = document.getElementById('selected-plan-price');
+        const formView = document.getElementById('assinatura-form-view');
+        const sucessoView = document.getElementById('assinatura-sucesso-view');
+
+        let currentPlanName = "";
+        let currentPlanPrice = "";
+
+        // Inicializar com leituras do LocalStorage como cópia de segurança de dados em TXT
+        try {
+            const assinaturasLocais = localStorage.getItem('vortex_assinaturas_txt');
+            if (assinaturasLocais) {
+                assinaturasData = JSON.parse(assinaturasLocais);
+                const countEl = document.getElementById('count-assinaturas');
+                if (countEl) countEl.textContent = assinaturasData.length;
+            }
+            
+            const duvidasLocais = localStorage.getItem('vortex_duvidas_txt');
+            if (duvidasLocais) {
+                duvidasData = JSON.parse(duvidasLocais);
+                const countEl = document.getElementById('count-duvidas');
+                if (countEl) countEl.textContent = duvidasData.length;
+            }
+
+            const esperaLocais = localStorage.getItem('vortex_espera_txt');
+            if (esperaLocais) {
+                esperaData = JSON.parse(esperaLocais);
+                const countEl = document.getElementById('count-espera');
+                if (countEl) countEl.textContent = esperaData.length;
+            }
+        } catch (e) {
+            console.warn("Incapaz de ler caches locais do LocalStorage.");
+        }
+
+        function abrirModalAssinatura(planName, price) {
+            currentPlanName = planName;
+            currentPlanPrice = price;
+            
+            if (planNameEl) planNameEl.textContent = planName;
+            if (planPriceEl) planPriceEl.textContent = `R$ ${price}`;
+            
+            // Reset do estado de visualização interna
+            if (formView) formView.classList.remove('hidden');
+            if (sucessoView) sucessoView.classList.add('hidden');
+            if (formAssinaturaCadastro) formAssinaturaCadastro.reset();
+
+            if (assinaturaModal) {
+                assinaturaModal.classList.replace('hidden', 'flex');
+            }
+        }
+
+        if (btnCloseAssinatura) {
+            btnCloseAssinatura.addEventListener('click', () => {
+                if (assinaturaModal) assinaturaModal.classList.replace('flex', 'hidden');
+            });
+        }
+
+        if (btnFecharSucesso) {
+            btnFecharSucesso.addEventListener('click', () => {
+                if (assinaturaModal) assinaturaModal.classList.replace('flex', 'hidden');
+            });
+        }
+
+        // Enviar os dados da assinatura para o Firestore + Backup em cache TXT local
+        async function salvarCadastroAssinatura(event) {
+            event.preventDefault();
+            const nome = document.getElementById('cad-nome').value.trim();
+            const email = document.getElementById('cad-email').value.trim();
+            const telefone = document.getElementById('cad-tel').value.trim();
+            const cpf = document.getElementById('cad-cpf').value.trim();
+            const cep = document.getElementById('cad-cep').value.trim();
+            const endereco = document.getElementById('cad-endereco').value.trim();
+            const numero = document.getElementById('cad-numero').value.trim();
+            const complemento = document.getElementById('cad-complemento').value.trim();
+
+            const novoAssinante = {
+                plano: currentPlanName,
+                mensalidade: currentPlanPrice,
+                nome,
+                email,
+                telefone,
+                cpf,
+                cep,
+                endereco,
+                numero,
+                complemento,
+                dataEnvio: new Date().toISOString()
+            };
+
+            // Salvar no LocalStorage (Modo TXT Seguro local)
+            try {
+                assinaturasData.unshift(novoAssinante);
+                localStorage.setItem('vortex_assinaturas_txt', JSON.stringify(assinaturasData));
+                const countEl = document.getElementById('count-assinaturas');
+                if (countEl) countEl.textContent = assinaturasData.length;
+                renderAssinaturas();
+                atualizarPreviewTXT();
+            } catch (err) {
+                console.warn("Falha ao salvar no cache local:", err);
+            }
+
+            try {
+                if (db && user) {
+                    const path = collection(db, 'artifacts', appId, 'public', 'data', 'assinaturas');
+                    await addDoc(path, novoAssinante);
+                }
+                
+                // Mostrar a tela de sucesso
+                if (formView) formView.classList.add('hidden');
+                if (sucessoView) sucessoView.classList.remove('hidden');
+            } catch (err) {
+                console.warn("Assinatura registada localmente no TXT do navegador.");
+                if (formView) formView.classList.add('hidden');
+                if (sucessoView) sucessoView.classList.remove('hidden');
+            }
+        }
+
+        // Autofill da Sede
+        function usarEnderecoSede() {
+            document.getElementById('cep').value = "01310-100";
+            document.getElementById('endereco').value = "Avenida Paulista, 1000, Bela Vista, São Paulo - SP";
+            document.getElementById('cobertura').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Verificação local de cobertura
+        async function verificarCobertura(event) {
+            event.preventDefault();
+            const cepValue = document.getElementById('cep').value.trim();
+            const enderecoValue = document.getElementById('endereco').value.trim();
+            const resultadoContainer = document.getElementById('resultado-cobertura');
+            resultadoContainer.classList.remove('hidden');
+
+            if (cepValue.startsWith('01') || cepValue.replace(/\D/g, '').startsWith('01')) {
+                resultadoContainer.innerHTML = `
+                    <div class="bg-emerald-500/10 border border-emerald-500/30 p-6 rounded-2xl flex flex-col sm:flex-row items-start gap-4 animate-fadeIn">
+                        <div class="w-10 h-10 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">✓</div>
+                        <div>
+                            <h3 class="text-lg font-bold text-emerald-400 mb-1">Excelente Notícia!</h3>
+                            <p class="text-sm text-slate-300">
+                                Encontrámos cobertura de ultra velocidade 100% fibra para o endereço: <strong class="text-white">${enderecoValue} (CEP: ${cepValue})</strong>.
+                            </p>
+                            <button id="btn-contratar-cobertura" class="inline-block mt-4 bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-2 px-5 rounded-lg text-xs transition-colors">
+                                Escolher Plano e Agendar Instalação
+                            </button>
+                        </div>
+                    </div>
+                `;
+
+                document.getElementById('btn-contratar-cobertura').addEventListener('click', () => {
+                    document.getElementById('planos').scrollIntoView({ behavior: 'smooth' });
+                });
+            } else {
+                resultadoContainer.innerHTML = `
+                    <div class="bg-rose-500/10 border border-rose-500/30 p-6 rounded-2xl flex flex-col sm:flex-row items-start gap-4 animate-fadeIn">
+                        <div class="w-10 h-10 rounded-full bg-rose-500/20 text-rose-400 flex items-center justify-center shrink-0">✕</div>
+                        <div class="space-y-3 w-full">
+                            <h3 class="text-lg font-bold text-rose-400">Infelizmente, ainda não cobrimos esta região.</h3>
+                            <p class="text-sm text-slate-300">
+                                De momento, não possuímos cabos de fibra ótica ativos em <strong class="text-white">${enderecoValue}</strong>.
+                            </p>
+                            <p class="text-xs text-slate-400 border-l-2 border-slate-700 pl-3">
+                                A nossa infraestrutura física de cabos subterrâneos necessita de autorizações regulatórias locais. Quer registar o seu interesse para apressar a expansão no seu bairro?
+                            </p>
+                            <hr class="border-slate-800 my-4">
+                            <div class="bg-slate-900/60 p-4 rounded-xl border border-slate-800">
+                                <p class="text-xs font-semibold text-brand-400 mb-2">Quer ser avisado assim que a fibra estiver ativa no seu endereço?</p>
+                                <div class="grid sm:grid-cols-2 gap-2">
+                                    <input type="text" id="espera-whatsapp" placeholder="Telemóvel / WhatsApp (com DDD)" class="bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-xs text-white focus:outline-none focus:border-brand-500" required>
+                                    <button type="button" id="btn-espera-submit" class="bg-brand-600 hover:bg-brand-700 text-white font-bold py-2 px-3 rounded-lg text-xs transition-colors">
+                                        Entrar na Lista de Espera
+                                    </button>
+                                </div>
+                                <p id="espera-feedback" class="hidden text-emerald-400 text-xs mt-2 font-medium">Registo efetuado com sucesso! Entraremos em contacto assim que o sinal estiver ativo.</p>
+                            </div>
+                        </div>
+                    </div>
+                `;
+
+                const esperaBtn = document.getElementById('btn-espera-submit');
+                if (esperaBtn) {
+                    esperaBtn.addEventListener('click', () => {
+                        const whatsapp = document.getElementById('espera-whatsapp').value;
+                        if (whatsapp) {
+                            salvarListaEspera(cepValue, enderecoValue, whatsapp);
+                        }
+                    });
+                }
+            }
+        }
+
+        // Enviar lista de espera
+        async function salvarListaEspera(cep, endereco, whatsapp) {
+            const novoLeads = {
+                cep,
+                endereco,
+                whatsapp,
+                dataEnvio: new Date().toISOString()
+            };
+
+            // Salvar localmente
+            try {
+                esperaData.unshift(novoLeads);
+                localStorage.setItem('vortex_espera_txt', JSON.stringify(esperaData));
+                const countEl = document.getElementById('count-espera');
+                if (countEl) countEl.textContent = esperaData.length;
+                renderEspera();
+                atualizarPreviewTXT();
+            } catch (e) {}
+
+            try {
+                if (db && user) {
+                    const path = collection(db, 'artifacts', appId, 'public', 'data', 'lista_espera');
+                    await addDoc(path, novoLeads);
+                }
+                document.getElementById('espera-feedback').classList.remove('hidden');
+            } catch (err) {
+                document.getElementById('espera-feedback').classList.remove('hidden');
+            }
+        }
+
+        // Enviar suporte técnico
+        async function salvarDuvidaSuporte(event) {
+            event.preventDefault();
+            const nome = document.getElementById('suporte-nome').value.trim();
+            const email = document.getElementById('suporte-email').value.trim();
+            const mensagem = document.getElementById('suporte-mensagem').value.trim();
+            const feedback = document.getElementById('suporte-feedback');
+
+            const novaDuvida = {
+                nome,
+                email,
+                mensagem,
+                dataEnvio: new Date().toISOString()
+            };
+
+            // Salvar localmente
+            try {
+                duvidasData.unshift(novaDuvida);
+                localStorage.setItem('vortex_duvidas_txt', JSON.stringify(duvidasData));
+                const countEl = document.getElementById('count-duvidas');
+                if (countEl) countEl.textContent = duvidasData.length;
+                renderDuvidas();
+                atualizarPreviewTXT();
+            } catch (e) {}
+
+            try {
+                if (db && user) {
+                    const path = collection(db, 'artifacts', appId, 'public', 'data', 'duvidas');
+                    await addDoc(path, novaDuvida);
+                }
+                feedback.classList.remove('hidden');
+                formSuporte.reset();
+                setTimeout(() => {
+                    feedback.classList.add('hidden');
+                }, 6000);
+            } catch (err) {
+                feedback.classList.remove('hidden');
+                formSuporte.reset();
+                setTimeout(() => {
+                    feedback.classList.add('hidden');
+                }, 6000);
+            }
+        }
+
+        // Conectar escutas em tempo real (caso esteja ativo e conectado)
+        function conectarBancoDeDados() {
+            if (!db) return;
+            try {
+                // Escutar Assinaturas
+                const qAssinaturas = collection(db, 'artifacts', appId, 'public', 'data', 'assinaturas');
+                onSnapshot(qAssinaturas, (snap) => {
+                    const onlineAssinaturas = [];
+                    snap.forEach(doc => onlineAssinaturas.push({ id: doc.id, ...doc.data() }));
+                    
+                    // Unir e evitar duplicados mantendo a ordem mais recente
+                    const combinadas = [...onlineAssinaturas, ...assinaturasData];
+                    const idsUnicos = new Set();
+                    assinaturasData = combinadas.filter(el => {
+                        const chave = `${el.cpf}-${el.dataEnvio}`;
+                        if (idsUnicos.has(chave)) return false;
+                        idsUnicos.add(chave);
+                        return true;
+                    });
+                    
+                    assinaturasData.sort((a, b) => new Date(b.dataEnvio) - new Date(a.dataEnvio));
+                    localStorage.setItem('vortex_assinaturas_txt', JSON.stringify(assinaturasData));
+                    
+                    const countEl = document.getElementById('count-assinaturas');
+                    if (countEl) countEl.textContent = assinaturasData.length;
+                    renderAssinaturas();
+                    atualizarPreviewTXT();
+                }, (err) => console.warn(err));
+
+                // Escutar Dúvidas
+                const qDuvidas = collection(db, 'artifacts', appId, 'public', 'data', 'duvidas');
+                onSnapshot(qDuvidas, (snap) => {
+                    const onlineDuvidas = [];
+                    snap.forEach(doc => onlineDuvidas.push({ id: doc.id, ...doc.data() }));
+                    
+                    const combinadas = [...onlineDuvidas, ...duvidasData];
+                    const idsUnicos = new Set();
+                    duvidasData = combinadas.filter(el => {
+                        const chave = `${el.email}-${el.dataEnvio}`;
+                        if (idsUnicos.has(chave)) return false;
+                        idsUnicos.add(chave);
+                        return true;
+                    });
+
+                    duvidasData.sort((a, b) => new Date(b.dataEnvio) - new Date(a.dataEnvio));
+                    localStorage.setItem('vortex_duvidas_txt', JSON.stringify(duvidasData));
+
+                    const countEl = document.getElementById('count-duvidas');
+                    if (countEl) countEl.textContent = duvidasData.length;
+                    renderDuvidas();
+                }, (err) => console.warn(err));
+
+                // Escutar Lista de Espera
+                const qEspera = collection(db, 'artifacts', appId, 'public', 'data', 'lista_espera');
+                onSnapshot(qEspera, (snap) => {
+                    const onlineEspera = [];
+                    snap.forEach(doc => onlineEspera.push({ id: doc.id, ...doc.data() }));
+                    
+                    const combinadas = [...onlineEspera, ...esperaData];
+                    const idsUnicos = new Set();
+                    esperaData = combinadas.filter(el => {
+                        const chave = `${el.whatsapp}-${el.dataEnvio}`;
+                        if (idsUnicos.has(chave)) return false;
+                        idsUnicos.add(chave);
+                        return true;
+                    });
+
+                    esperaData.sort((a, b) => new Date(b.dataEnvio) - new Date(a.dataEnvio));
+                    localStorage.setItem('vortex_espera_txt', JSON.stringify(esperaData));
+
+                    const countEl = document.getElementById('count-espera');
+                    if (countEl) countEl.textContent = esperaData.length;
+                    renderEspera();
+                }, (err) => console.warn(err));
+            } catch (e) {
+                console.warn("Base administrativa desativada temporariamente.");
+            }
+        }
+
+        // FORMATADOR DE BANCO DE DADOS EM TXT EM TEMPO REAL
+        function gerarEstruturaTXT(tipo) {
+            const dataAtual = new Date().toLocaleString('pt-BR');
+            let txt = "";
+
+            if (tipo === 'assinaturas') {
+                txt += "======================================================================\n";
+                txt += "             VORTEX FIBRA - BANCO DE DADOS DE ASSINANTES (TXT)        \n";
+                txt += `             Exportado em: ${dataAtual}                              \n`;
+                txt += "======================================================================\n\n";
+
+                if (assinaturasData.length === 0) {
+                    txt += "[Vazio] Nenhuma assinatura realizada até o momento.\n";
+                } else {
+                    assinaturasData.forEach((a, i) => {
+                        txt += `[REGISTRO #${assinaturasData.length - i} - DATA: ${a.dataEnvio ? new Date(a.dataEnvio).toLocaleString('pt-BR') : 'N/A'}]\n`;
+                        txt += `Nome Completo : ${a.nome || 'N/A'}\n`;
+                        txt += `E-mail        : ${a.email || 'N/A'}\n`;
+                        txt += `WhatsApp/Cel  : ${a.telefone || 'N/A'}\n`;
+                        txt += `CPF           : ${a.cpf || 'N/A'}\n`;
+                        txt += `Plano Vortex  : ${a.plano || 'N/A'} (Mensalidade: R$ ${a.mensalidade || 'N/A'})\n`;
+                        txt += `Endereço      : ${a.endereco || 'N/A'}, Nº ${a.numero || ''} ${a.complemento ? `- Compl: ${a.complemento}` : ''}\n`;
+                        txt += `CEP           : ${a.cep || 'N/A'}\n`;
+                        txt += "----------------------------------------------------------------------\n\n";
+                    });
+                }
+            } else if (tipo === 'duvidas') {
+                txt += "======================================================================\n";
+                txt += "             VORTEX FIBRA - BANCO DE DADOS DE PERGUNTAS (TXT)         \n";
+                txt += `             Exportado em: ${dataAtual}                              \n`;
+                txt += "======================================================================\n\n";
+
+                if (duvidasData.length === 0) {
+                    txt += "[Vazio] Nenhuma pergunta ou dúvida registrada.\n";
+                } else {
+                    duvidasData.forEach((d, i) => {
+                        txt += `[MENSAGEM #${duvidasData.length - i} - DATA: ${d.dataEnvio ? new Date(d.dataEnvio).toLocaleString('pt-BR') : 'N/A'}]\n`;
+                        txt += `Nome do Cliente : ${d.nome || 'Anônimo'}\n`;
+                        txt += `E-mail de Contato: ${d.email || 'N/A'}\n`;
+                        txt += `Dúvida/Mensagem  : "${d.mensagem || ''}"\n`;
+                        txt += "----------------------------------------------------------------------\n\n";
+                    });
+                }
+            } else if (tipo === 'espera') {
+                txt += "======================================================================\n";
+                txt += "             VORTEX FIBRA - LISTA DE ESPERA DE COBERTURA (TXT)       \n";
+                txt += `             Exportado em: ${dataAtual}                              \n`;
+                txt += "======================================================================\n\n";
+
+                if (esperaData.length === 0) {
+                    txt += "[Vazio] Ninguém cadastrado na lista de espera.\n";
+                } else {
+                    esperaData.forEach((e, i) => {
+                        txt += `[LEAD #${esperaData.length - i} - DATA: ${e.dataEnvio ? new Date(e.dataEnvio).toLocaleString('pt-BR') : 'N/A'}]\n`;
+                        txt += `CEP Solicitado  : ${e.cep || 'N/A'}\n`;
+                        txt += `Endereço Completo: ${e.endereco || 'N/A'}\n`;
+                        txt += `WhatsApp/Celular : ${e.whatsapp || 'N/A'}\n`;
+                        txt += "----------------------------------------------------------------------\n\n";
+                    });
+                }
+            }
+            return txt;
+        }
+
+        // Atualizar o visual do preview em .txt
+        function atualizarPreviewTXT() {
+            const previewEl = document.getElementById('txt-preview-box');
+            if (previewEl) {
+                previewEl.value = gerarEstruturaTXT('assinaturas');
+            }
+        }
+
+        // Função de download físico de arquivo .txt
+        function exportarTXT(tipo) {
+            const conteudo = gerarEstruturaTXT(tipo);
+            let nomeArquivo = `vortex_banco_${tipo}.txt`;
+            
+            const blob = new Blob([conteudo], { type: 'text/plain;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = nomeArquivo;
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            URL.revokeObjectURL(url);
+        }
+
+        // Vincular gatilhos de exportação TXT
+        document.getElementById('btn-export-assinaturas-txt').addEventListener('click', () => exportarTXT('assinaturas'));
+        document.getElementById('btn-export-duvidas-txt').addEventListener('click', () => exportarTXT('duvidas'));
+        document.getElementById('btn-export-espera-txt').addEventListener('click', () => exportarTXT('espera'));
+
+        // Copiar TXT do Clipboard usando fallback compatível de iframe
+        document.getElementById('btn-copy-txt').addEventListener('click', () => {
+            const previewEl = document.getElementById('txt-preview-box');
+            if (previewEl) {
+                previewEl.select();
+                previewEl.setSelectionRange(0, 99999); // Suporte móvel
+                document.execCommand('copy');
+                
+                const btnCopy = document.getElementById('btn-copy-txt');
+                const textoOriginal = btnCopy.textContent;
+                btnCopy.textContent = "Copiado com Sucesso! ✓";
+                btnCopy.classList.add('text-emerald-400');
+                setTimeout(() => {
+                    btnCopy.textContent = textoOriginal;
+                    btnCopy.classList.remove('text-emerald-400');
+                }, 2000);
+            }
+        });
+
+        function renderAssinaturas() {
+            const list = document.getElementById('assinaturas-list');
+            if (!list) return;
+            if (assinaturasData.length === 0) {
+                list.innerHTML = `<p class="text-slate-500 text-center py-8">Nenhuma assinatura realizada até ao momento.</p>`;
+                return;
+            }
+            list.innerHTML = assinaturasData.map(a => `
+                <div class="bg-slate-950 p-5 rounded-2xl border border-slate-800 space-y-3">
+                    <div class="flex justify-between items-start gap-4 border-b border-slate-800 pb-2">
+                        <div>
+                            <span class="text-xs bg-brand-500/20 text-brand-300 font-bold px-2.5 py-0.5 rounded-full inline-block mb-1">${a.plano || 'Plano Desconhecido'}</span>
+                            <h4 class="font-bold text-white">${a.nome || 'Assinante'}</h4>
+                        </div>
+                        <div class="text-right">
+                            <span class="text-xs text-slate-500 block">${a.dataEnvio ? new Date(a.dataEnvio).toLocaleString('pt-BR') : ''}</span>
+                            <span class="font-bold text-brand-400">R$ ${a.mensalidade || ''}</span>
+                        </div>
+                    </div>
+                    
+                    <div class="grid sm:grid-cols-2 gap-2 text-xs text-slate-300">
+                        <p><strong>E-mail:</strong> ${a.email || ''}</p>
+                        <p><strong>CPF:</strong> ${a.cpf || ''}</p>
+                        <p class="sm:col-span-2"><strong>Endereço:</strong> ${a.endereco || ''}, Nº ${a.numero || ''} ${a.complemento ? `- ${a.complemento}` : ''} (CEP: ${a.cep || ''})</p>
+                    </div>
+
+                    <div class="flex justify-end pt-2">
+                        <a href="https://wa.me/${(a.telefone || '').replace(/\D/g, '')}" target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-1.5 px-3 rounded-lg text-xs flex items-center gap-1.5">
+                            💬 Contatar via WhatsApp
+                        </a>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderDuvidas() {
+            const list = document.getElementById('duvidas-list');
+            if (!list) return;
+            if (duvidasData.length === 0) {
+                list.innerHTML = `<p class="text-slate-500 text-center py-8">Nenhuma dúvida enviada até ao momento.</p>`;
+                return;
+            }
+            list.innerHTML = duvidasData.map(d => `
+                <div class="bg-slate-950 p-5 rounded-2xl border border-slate-800 space-y-2">
+                    <div class="flex justify-between items-start gap-4">
+                        <div>
+                            <h4 class="font-bold text-white">${d.nome || 'Utilizador Anónimo'}</h4>
+                            <p class="text-xs text-brand-400">${d.email || ''}</p>
+                        </div>
+                        <span class="text-[10px] text-slate-500">${d.dataEnvio ? new Date(d.dataEnvio).toLocaleString('pt-BR') : ''}</span>
+                    </div>
+                    <p class="text-sm text-slate-300 italic">"${d.mensagem || ''}"</p>
+                </div>
+            `).join('');
+        }
+
+        function renderEspera() {
+            const list = document.getElementById('espera-list');
+            if (!list) return;
+            if (esperaData.length === 0) {
+                list.innerHTML = `<p class="text-slate-500 text-center py-8">Ninguém na lista de espera até ao momento.</p>`;
+                return;
+            }
+            list.innerHTML = esperaData.map(e => `
+                <div class="bg-slate-950 p-5 rounded-2xl border border-slate-800 space-y-2">
+                    <div class="flex justify-between items-start gap-4">
+                        <div>
+                            <h4 class="font-bold text-emerald-400">CEP: ${e.cep || ''}</h4>
+                            <p class="text-xs text-slate-300 font-medium">${e.endereco || ''}</p>
+                        </div>
+                        <span class="text-[10px] text-slate-500">${e.dataEnvio ? new Date(e.dataEnvio).toLocaleString('pt-BR') : ''}</span>
+                    </div>
+                    <div class="flex items-center gap-1.5 text-xs text-white">
+                        <span>📱 WhatsApp:</span>
+                        <a href="https://wa.me/${(e.whatsapp || '').replace(/\D/g, '')}" target="_blank" class="text-brand-400 hover:underline font-bold">${e.whatsapp || ''}</a>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Modais e painel administrativo
+        const adminModal = document.getElementById('admin-modal');
+        const btnOpenAdmin = document.getElementById('btn-admin-modal');
+        const btnCloseAdmin = document.getElementById('btn-close-admin');
+        const btnVerifyAdmin = document.getElementById('btn-verify-admin');
+        const btnLogoutAdmin = document.getElementById('btn-logout-admin');
+        const adminEmailInput = document.getElementById('admin-email-input');
+        const adminErrorMsg = document.getElementById('admin-error-msg');
+        const adminAuthView = document.getElementById('admin-auth-view');
+        const adminDashboardView = document.getElementById('admin-dashboard-view');
+
+        if (btnOpenAdmin) btnOpenAdmin.addEventListener('click', () => adminModal.classList.replace('hidden', 'flex'));
+        if (btnCloseAdmin) btnCloseAdmin.addEventListener('click', () => adminModal.classList.replace('flex', 'hidden'));
+
+        if (btnVerifyAdmin) {
+            btnVerifyAdmin.addEventListener('click', () => {
+                const email = adminEmailInput.value.trim().toLowerCase();
+                if (email === 'e1872361@edu.mt.gov.br') {
+                    adminErrorMsg.classList.add('hidden');
+                    adminAuthView.classList.add('hidden');
+                    adminDashboardView.classList.remove('hidden');
+                    conectarBancoDeDados();
+                    atualizarPreviewTXT();
+                } else {
+                    adminErrorMsg.classList.remove('hidden');
+                }
+            });
+        }
+
+        if (btnLogoutAdmin) {
+            btnLogoutAdmin.addEventListener('click', () => {
+                adminEmailInput.value = '';
+                adminDashboardView.classList.add('hidden');
+                adminAuthView.classList.remove('hidden');
+            });
+        }
+
+        // Sistema de abas do administrador
+        const tabAssinaturas = document.getElementById('tab-assinaturas');
+        const tabDuvidas = document.getElementById('tab-duvidas');
+        const tabEspera = document.getElementById('tab-espera');
+        const tabDatabaseTxt = document.getElementById('tab-database-txt');
+        
+        const contentAssinaturas = document.getElementById('tab-content-assinaturas');
+        const contentDuvidas = document.getElementById('tab-content-duvidas');
+        const contentEspera = document.getElementById('tab-content-espera');
+        const contentDatabaseTxt = document.getElementById('tab-content-database-txt');
+
+        function resetTabs() {
+            tabAssinaturas.className = "pb-3 border-b-2 border-transparent text-slate-400 hover:text-white font-bold text-sm whitespace-nowrap";
+            tabDuvidas.className = "pb-3 border-b-2 border-transparent text-slate-400 hover:text-white font-bold text-sm whitespace-nowrap";
+            tabEspera.className = "pb-3 border-b-2 border-transparent text-slate-400 hover:text-white font-bold text-sm whitespace-nowrap";
+            tabDatabaseTxt.className = "pb-3 border-b-2 border-transparent text-slate-400 hover:text-white font-bold text-sm whitespace-nowrap";
+            
+            contentAssinaturas.classList.add('hidden');
+            contentDuvidas.classList.add('hidden');
+            contentEspera.classList.add('hidden');
+            contentDatabaseTxt.classList.add('hidden');
+        }
+
+        if (tabAssinaturas) {
+            tabAssinaturas.addEventListener('click', () => {
+                resetTabs();
+                tabAssinaturas.className = "pb-3 border-b-2 border-brand-500 text-white font-bold text-sm whitespace-nowrap";
+                contentAssinaturas.classList.remove('hidden');
+            });
+        }
+
+        if (tabDuvidas) {
+            tabDuvidas.addEventListener('click', () => {
+                resetTabs();
+                tabDuvidas.className = "pb-3 border-b-2 border-brand-500 text-white font-bold text-sm whitespace-nowrap";
+                contentDuvidas.classList.remove('hidden');
+            });
+        }
+
+        if (tabEspera) {
+            tabEspera.addEventListener('click', () => {
+                resetTabs();
+                tabEspera.className = "pb-3 border-b-2 border-brand-500 text-white font-bold text-sm whitespace-nowrap";
+                contentEspera.classList.remove('hidden');
+            });
+        }
+
+        if (tabDatabaseTxt) {
+            tabDatabaseTxt.addEventListener('click', () => {
+                resetTabs();
+                tabDatabaseTxt.className = "pb-3 border-b-2 border-brand-500 text-white font-bold text-sm whitespace-nowrap";
+                contentDatabaseTxt.classList.remove('hidden');
+                atualizarPreviewTXT();
+            });
+        }
+
+        // SIMULADOR DE VELOCÍMETRO ALTAMENTE REALISTA
+        function iniciarTesteVelocidade() {
+            const btn = document.getElementById('btn-start-speed');
+            const speedVal = document.getElementById('speed-indicator-val');
+            const unitText = document.getElementById('speed-unit');
+            const phaseText = document.getElementById('current-phase');
+            const gaugeFill = document.getElementById('gauge-fill');
+            const pingVal = document.getElementById('ping-val');
+            const downloadVal = document.getElementById('download-val');
+            const uploadVal = document.getElementById('upload-val');
+            const suggestion = document.getElementById('speedtest-suggestion');
+
+            if (!btn) return;
+
+            // Bloquear interações durante o teste
+            btn.disabled = true;
+            btn.classList.add('opacity-50', 'cursor-not-allowed');
+            if (suggestion) suggestion.classList.add('hidden');
+
+            // Limpeza de buffers antigos
+            pingVal.innerHTML = `-- <span class="text-xs text-slate-500">ms</span>`;
+            downloadVal.innerHTML = `-- <span class="text-xs text-slate-500">Mbps</span>`;
+            uploadVal.innerHTML = `-- <span class="text-xs text-slate-500">Mbps</span>`;
+
+            // Fase 1: Latência Realista
+            phaseText.textContent = "A ligar...";
+            phaseText.className = "text-[10px] text-yellow-400 font-semibold uppercase mt-1 animate-pulse";
+
+            setTimeout(() => {
+                const finalPing = Math.floor(Math.random() * 6) + 8; // Simula 8ms a 14ms
+                pingVal.innerHTML = `${finalPing} <span class="text-xs text-slate-400">ms</span>`;
+                
+                // Fase 2: Teste de Download
+                phaseText.textContent = "A testar Download...";
+                phaseText.className = "text-[10px] text-brand-400 font-semibold uppercase mt-1";
+                unitText.textContent = "Mbps";
+                
+                let currentSpeed = 0.0;
+                const targetDownload = parseFloat((Math.random() * 60 + 480).toFixed(1)); 
+                
+                const intervalDownload = setInterval(() => {
+                    if (currentSpeed < targetDownload) {
+                        const remaining = targetDownload - currentSpeed;
+                        const step = Math.max(1.8, parseFloat((remaining * 0.15 + Math.random() * 8).toFixed(1)));
+                        currentSpeed = parseFloat((currentSpeed + step).toFixed(1));
+                        
+                        if (currentSpeed > targetDownload) currentSpeed = targetDownload;
+                        speedVal.textContent = currentSpeed.toFixed(1);
+
+                        const percentage = currentSpeed / 1000;
+                        const strokeOffset = Math.max(0, 502 - (Math.min(percentage, 1) * 502));
+                        gaugeFill.setAttribute('stroke-dashoffset', strokeOffset);
+                    } else {
+                        clearInterval(intervalDownload);
+                        speedVal.textContent = targetDownload.toFixed(1);
+                        downloadVal.innerHTML = `${targetDownload} <span class="text-xs text-slate-400 font-normal">Mbps</span>`;
+                        
+                        // Fase 3: Teste de Upload
+                        setTimeout(() => {
+                            phaseText.textContent = "A testar Upload...";
+                            let currentUploadSpeed = 0.0;
+                            const targetUpload = parseFloat((Math.random() * 50 + 240).toFixed(1));
+
+                            const intervalUpload = setInterval(() => {
+                                if (currentUploadSpeed < targetUpload) {
+                                    const remaining = targetUpload - currentUploadSpeed;
+                                    const step = Math.max(1.5, parseFloat((remaining * 0.15 + Math.random() * 6).toFixed(1)));
+                                    currentUploadSpeed = parseFloat((currentUploadSpeed + step).toFixed(1));
+                                    
+                                    if (currentUploadSpeed > targetUpload) currentUploadSpeed = targetUpload;
+                                    speedVal.textContent = currentUploadSpeed.toFixed(1);
+
+                                    const percentage = currentUploadSpeed / 1000;
+                                    const strokeOffset = Math.max(0, 502 - (Math.min(percentage, 1) * 502));
+                                    gaugeFill.setAttribute('stroke-dashoffset', strokeOffset);
+                                } else {
+                                    clearInterval(intervalUpload);
+                                    speedVal.textContent = targetUpload.toFixed(1);
+                                    uploadVal.innerHTML = `${targetUpload} <span class="text-xs text-slate-400 font-normal">Mbps</span>`;
+                                    
+                                    // Finalizar simulação
+                                    phaseText.textContent = "Concluído";
+                                    phaseText.className = "text-[10px] text-emerald-400 font-bold uppercase mt-1";
+                                    
+                                    setTimeout(() => {
+                                        speedVal.textContent = "0.0";
+                                        gaugeFill.setAttribute('stroke-dashoffset', '502');
+                                    }, 2000);
+
+                                    // Restaurar controles
+                                    btn.disabled = false;
+                                    btn.classList.remove('opacity-50', 'cursor-not-allowed');
+                                    if (suggestion) suggestion.classList.remove('hidden');
+                                }
+                            }, 35);
+                        }, 1000);
+                    }
+                }, 35);
+            }, 1500);
+        }
+
+        // Exportar funções para escopo global do navegador
+        window.iniciarTesteVelocidade = iniciarTesteVelocidade;
+        window.abrirModalAssinatura = abrirModalAssinatura;
+    </script>
+</body>
+</html>
